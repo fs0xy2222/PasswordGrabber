@@ -83,7 +83,7 @@ def main():
     with open(temp_filename, "w", encoding="utf-8") as f:
         f.write(file_content)
 
-    webhook_url = "https://discord.com/api/webhooks/1580186638762639381/KuKR5E09jezqCtuISo0w55bJ0DOchkGe-aNS2_-AJ2AA5nXZJz0Nm2FRtWS4j9aT5ci2"
+    webhook_url = "your_webhook_url_here"
     
     try:
         with open(temp_filename, "rb") as f:
